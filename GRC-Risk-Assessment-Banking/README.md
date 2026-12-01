@@ -90,4 +90,4 @@ In a real assessment, a GRC analyst would validate the asset inventory, threat i
 
 ---
 
-**Disclaimer:** This portfolio project is an independent educational demonstration based on a course-provided fictional scenario. It does not represent an audit, certification, compliance opinion or assessment of an actual financial institution.
+**Disclaimer:** This portfolio project is an independent educational demonstration based on Google Cybersecurity Certification course-provided fictional scenario. It does not represent an audit, certification, compliance opinion or assessment of an actual financial institution.
